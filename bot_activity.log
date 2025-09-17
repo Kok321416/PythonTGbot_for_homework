@@ -1,0 +1,125 @@
+2025-09-17 11:35:45,633 - INFO - Запуск бота...
+2025-09-17 11:35:45,645 - INFO - Start polling
+2025-09-17 11:35:46,281 - INFO - Run polling for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 11:36:21,514 - INFO - Update id=701132344 is not handled. Duration 6 ms by bot id=8347672330
+2025-09-17 11:36:35,914 - INFO - Запуск бота...
+2025-09-17 11:36:35,920 - INFO - Start polling
+2025-09-17 11:36:36,502 - INFO - Run polling for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 11:36:48,627 - INFO - Update id=701132345 is not handled. Duration 3 ms by bot id=8347672330
+2025-09-17 11:37:00,843 - INFO - Update id=701132346 is not handled. Duration 1 ms by bot id=8347672330
+2025-09-17 11:37:37,933 - INFO - Polling stopped
+2025-09-17 11:37:38,229 - INFO - Polling stopped for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 11:38:09,193 - INFO - Запуск бота...
+2025-09-17 11:38:09,202 - INFO - Start polling
+2025-09-17 11:38:09,779 - INFO - Run polling for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 11:38:28,570 - INFO - Polling stopped
+2025-09-17 11:38:28,831 - INFO - Polling stopped for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 11:40:20,732 - INFO - Запуск бота...
+2025-09-17 11:40:20,742 - INFO - Start polling
+2025-09-17 11:40:21,336 - INFO - Run polling for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 11:40:24,630 - INFO - Update id=701132347 is not handled. Duration 3 ms by bot id=8347672330
+2025-09-17 11:40:37,639 - INFO - Запуск бота...
+2025-09-17 11:40:37,645 - INFO - Start polling
+2025-09-17 11:40:38,118 - INFO - Run polling for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 11:42:21,215 - INFO - Запуск бота...
+2025-09-17 11:42:21,285 - INFO - Start polling
+2025-09-17 11:42:21,884 - INFO - Run polling for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 11:42:22,004 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:22,008 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8347672330)
+2025-09-17 11:42:26,153 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:26,153 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8347672330)
+2025-09-17 11:42:27,273 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:27,273 - WARNING - Sleep for 1.331945 seconds and try again... (tryings = 1, bot id = 8347672330)
+2025-09-17 11:42:31,725 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:31,726 - WARNING - Sleep for 1.249581 seconds and try again... (tryings = 1, bot id = 8347672330)
+2025-09-17 11:42:33,114 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:33,114 - WARNING - Sleep for 1.894479 seconds and try again... (tryings = 2, bot id = 8347672330)
+2025-09-17 11:42:37,175 - INFO - Connection established (tryings = 3, bot id = 8347672330)
+2025-09-17 11:42:37,207 - INFO - USER_ACTIVITY - ID: 665696674, @andrievskypsy, Артем Андриевский - ADMIN_INIT - SUCCESS - Admin andrievskypsy initialized
+2025-09-17 11:42:37,213 - INFO - USER_ACTIVITY - ID: 665696674, @andrievskypsy, Артем Андриевский - ADMIN_PANEL_ACCESS - SUCCESS
+2025-09-17 11:42:37,824 - INFO - Update id=701132348 is handled. Duration 641 ms by bot id=8347672330
+2025-09-17 11:42:38,132 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:38,134 - WARNING - Sleep for 1.645835 seconds and try again... (tryings = 2, bot id = 8347672330)
+2025-09-17 11:42:39,900 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:39,900 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8347672330)
+2025-09-17 11:42:42,399 - INFO - Connection established (tryings = 1, bot id = 8347672330)
+2025-09-17 11:42:42,586 - INFO - Update id=701132349 is handled. Duration 185 ms by bot id=8347672330
+2025-09-17 11:42:44,014 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:44,015 - WARNING - Sleep for 2.066935 seconds and try again... (tryings = 3, bot id = 8347672330)
+2025-09-17 11:42:46,206 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:46,206 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8347672330)
+2025-09-17 11:42:50,313 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:50,315 - WARNING - Sleep for 2.635000 seconds and try again... (tryings = 4, bot id = 8347672330)
+2025-09-17 11:42:53,071 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:53,071 - WARNING - Sleep for 1.291128 seconds and try again... (tryings = 1, bot id = 8347672330)
+2025-09-17 11:42:57,483 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:42:57,486 - WARNING - Sleep for 3.472353 seconds and try again... (tryings = 5, bot id = 8347672330)
+2025-09-17 11:43:00,929 - INFO - Connection established (tryings = 2, bot id = 8347672330)
+2025-09-17 11:43:01,077 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:43:01,078 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8347672330)
+2025-09-17 11:43:01,423 - INFO - Update id=701132350 is handled. Duration 491 ms by bot id=8347672330
+2025-09-17 11:43:05,203 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-09-17 11:43:05,203 - WARNING - Sleep for 4.457675 seconds and try again... (tryings = 6, bot id = 8347672330)
+2025-09-17 11:43:07,872 - INFO - Polling stopped
+2025-09-17 11:43:08,138 - INFO - Polling stopped for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 11:43:19,787 - INFO - Connection established (tryings = 7, bot id = 8347672330)
+2025-09-17 11:52:33,797 - INFO - Polling stopped
+2025-09-17 11:52:34,084 - INFO - Polling stopped for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 11:52:40,035 - INFO - Запуск бота...
+2025-09-17 11:52:40,045 - INFO - Start polling
+2025-09-17 11:52:40,638 - INFO - Run polling for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 11:52:48,527 - INFO - Update id=701132351 is handled. Duration 491 ms by bot id=8347672330
+2025-09-17 11:52:51,574 - INFO - Update id=701132352 is handled. Duration 129 ms by bot id=8347672330
+2025-09-17 11:53:11,007 - INFO - Update id=701132353 is handled. Duration 771 ms by bot id=8347672330
+2025-09-17 11:53:15,561 - INFO - Update id=701132354 is handled. Duration 267 ms by bot id=8347672330
+2025-09-17 11:53:16,899 - INFO - Update id=701132355 is handled. Duration 248 ms by bot id=8347672330
+2025-09-17 11:53:18,020 - INFO - Update id=701132356 is handled. Duration 290 ms by bot id=8347672330
+2025-09-17 11:53:22,746 - INFO - Update id=701132357 is handled. Duration 258 ms by bot id=8347672330
+2025-09-17 11:53:23,784 - INFO - Update id=701132358 is handled. Duration 532 ms by bot id=8347672330
+2025-09-17 11:53:25,455 - INFO - Update id=701132359 is handled. Duration 251 ms by bot id=8347672330
+2025-09-17 11:53:32,167 - INFO - Update id=701132360 is handled. Duration 253 ms by bot id=8347672330
+2025-09-17 11:53:35,092 - INFO - Update id=701132361 is handled. Duration 250 ms by bot id=8347672330
+2025-09-17 11:53:55,394 - INFO - USER_ACTIVITY - ID: 665696674, @andrievskypsy, Артем Андриевский - HOMEWORK_UPLOAD - SUCCESS - Groups: H-125/1, H-125/2, H-125/3, H-125C/1, H-125C/2, H-224/1, H-224/2, Date: 17.09.2025, File: homework_2025-09-17_20250917_115354.jpg
+2025-09-17 11:53:55,549 - INFO - Update id=701132362 is handled. Duration 1091 ms by bot id=8347672330
+2025-09-17 11:54:26,361 - INFO - USER_ACTIVITY - ID: 1178777793, Валерия Степанец - USER_START - SUCCESS
+2025-09-17 11:54:26,856 - INFO - Update id=701132363 is handled. Duration 506 ms by bot id=8347672330
+2025-09-17 11:54:29,849 - INFO - Update id=701132364 is handled. Duration 139 ms by bot id=8347672330
+2025-09-17 11:54:33,251 - INFO - Update id=701132365 is handled. Duration 281 ms by bot id=8347672330
+2025-09-17 11:54:38,876 - INFO - USER_ACTIVITY - ID: 1178777793, Валерия Степанец - HOMEWORK_DOWNLOAD - SUCCESS - Group: H-125/1, Date: 17.09.2025, File: homework_2025-09-17_20250917_115354.jpg
+2025-09-17 11:54:39,008 - INFO - Update id=701132366 is handled. Duration 709 ms by bot id=8347672330
+2025-09-17 11:54:57,583 - INFO - Update id=701132367 is handled. Duration 540 ms by bot id=8347672330
+2025-09-17 11:55:44,880 - INFO - Polling stopped
+2025-09-17 11:55:45,165 - INFO - Polling stopped for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 13:31:49,014 - INFO - Запуск бота...
+2025-09-17 13:31:49,026 - INFO - Start polling
+2025-09-17 13:31:49,743 - INFO - Run polling for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 13:32:03,477 - INFO - Update id=701132368 is handled. Duration 672 ms by bot id=8347672330
+2025-09-17 13:32:07,574 - INFO - Update id=701132369 is handled. Duration 154 ms by bot id=8347672330
+2025-09-17 13:32:10,132 - INFO - Update id=701132370 is handled. Duration 782 ms by bot id=8347672330
+2025-09-17 13:32:14,229 - INFO - Update id=701132371 is handled. Duration 238 ms by bot id=8347672330
+2025-09-17 13:32:18,059 - INFO - Update id=701132372 is handled. Duration 1201 ms by bot id=8347672330
+2025-09-17 13:32:25,394 - INFO - Update id=701132373 is handled. Duration 165 ms by bot id=8347672330
+2025-09-17 13:32:29,639 - INFO - Update id=701132374 is handled. Duration 426 ms by bot id=8347672330
+2025-09-17 13:32:34,332 - INFO - USER_ACTIVITY - ID: 665696674, @andrievskypsy, Артем Андриевский - HOMEWORK_DELETE - SUCCESS - Group: H-125/1, Date: 17.09.2025, File: homework_2025-09-17_20250917_115354.jpg
+2025-09-17 13:32:34,464 - INFO - Update id=701132375 is handled. Duration 153 ms by bot id=8347672330
+2025-09-17 13:32:42,783 - INFO - Update id=701132376 is handled. Duration 141 ms by bot id=8347672330
+2025-09-17 13:32:46,579 - INFO - Update id=701132377 is handled. Duration 259 ms by bot id=8347672330
+2025-09-17 13:32:48,496 - INFO - USER_ACTIVITY - ID: 665696674, @andrievskypsy, Артем Андриевский - HOMEWORK_DELETE - SUCCESS - Group: H-125/2, Date: 17.09.2025, File: homework_2025-09-17_20250917_115354.jpg
+2025-09-17 13:32:48,671 - INFO - Update id=701132378 is handled. Duration 191 ms by bot id=8347672330
+2025-09-17 13:32:59,715 - INFO - Update id=701132379 is handled. Duration 190 ms by bot id=8347672330
+2025-09-17 13:33:02,452 - INFO - Update id=701132380 is handled. Duration 317 ms by bot id=8347672330
+2025-09-17 13:33:05,920 - INFO - Update id=701132381 is handled. Duration 250 ms by bot id=8347672330
+2025-09-17 13:33:13,171 - INFO - USER_ACTIVITY - ID: 665696674, @andrievskypsy, Артем Андриевский - HOMEWORK_DELETE - SUCCESS - Group: H-125/3, Date: 17.09.2025, File: homework_2025-09-17_20250917_115354.jpg
+2025-09-17 13:33:13,361 - INFO - Update id=701132382 is handled. Duration 213 ms by bot id=8347672330
+2025-09-17 13:33:16,877 - INFO - Update id=701132383 is handled. Duration 147 ms by bot id=8347672330
+2025-09-17 13:33:19,771 - INFO - Update id=701132384 is handled. Duration 248 ms by bot id=8347672330
+2025-09-17 13:33:23,618 - INFO - USER_ACTIVITY - ID: 665696674, @andrievskypsy, Артем Андриевский - HOMEWORK_DELETE - SUCCESS - Group: H-125C/1, Date: 17.09.2025, File: homework_2025-09-17_20250917_115354.jpg
+2025-09-17 13:33:23,750 - INFO - Update id=701132385 is handled. Duration 154 ms by bot id=8347672330
+2025-09-17 13:33:43,837 - INFO - Update id=701132386 is handled. Duration 552 ms by bot id=8347672330
+2025-09-17 13:34:30,982 - INFO - Polling stopped
+2025-09-17 13:34:31,260 - INFO - Polling stopped for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 13:39:19,196 - INFO - Запуск бота...
+2025-09-17 13:39:19,213 - INFO - Start polling
+2025-09-17 13:39:19,781 - INFO - Run polling for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
+2025-09-17 13:39:37,549 - INFO - Polling stopped
+2025-09-17 13:39:37,826 - INFO - Polling stopped for bot @studing_place_bot id=8347672330 - 'IRKPO_studing_place_bot'
